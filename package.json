@@ -1,0 +1,27 @@
+{
+  "name": "recall-notice",
+  "version": "0.1.0",
+  "description": "When a fact your agents share turns out wrong, find every decision that rests on it.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "recall-notice": "src/mcp.js"
+  },
+  "scripts": {
+    "web": "node src/web.js",
+    "mcp": "node src/mcp.js",
+    "demo": "node scripts/demo.js",
+    "measure": "node scripts/measure.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
