@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recall Notice</title>
+<meta name="description" content="When a fact your agents share turns out wrong, find every decision that rests on it.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Recall Notice</h1>
+  <p id="news" aria-live="polite">Loading…</p>
+  <div id="player" hidden>
+    <button id="back" type="button">Back</button>
+    <input id="step" type="range" min="0" aria-label="Step in the recorded run">
+    <button id="next" type="button">Next</button>
+  </div>
+</header>
+<main>
+  <section id="board" aria-label="Facts and decisions">
+    <svg id="lines" aria-hidden="true"></svg>
+    <div id="lanes"></div>
+  </section>
+  <aside id="detail" aria-label="Selected item" aria-live="polite"></aside>
+</main>
+<footer id="about"></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
