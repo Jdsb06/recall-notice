@@ -43,6 +43,14 @@ export async function kitchen(notice, onStep = () => {}) {
     text: 'Reorder 20 kg of Marigold paste for Tuesday.',
     why: 'Cheapest delivered price.', restsOn: [price.id],
   });
+  const lunch = await fact('dispatch', 'Ridge School serves lunch at 12:15 and is 35 minutes away.', 'Ridge School order form');
+  await decide('dispatch', {
+    text: 'The van leaves at 11:30.', why: 'That is ten minutes to spare.', restsOn: [lunch.id],
+  });
+  const fruit = await fact('buying', 'Melons and grapes arrive on Friday.', 'Hallam Fruit delivery note');
+  await decide('menu', {
+    text: 'Saturday’s dessert is fruit salad.', why: 'The fruit will be a day old at most.', restsOn: [fruit.id],
+  });
 
   const recall = await step(notice.recall({
     by: 'buying', target: paste.id,

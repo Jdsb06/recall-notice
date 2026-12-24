@@ -63,7 +63,7 @@ tool('recall', 'Take back a fact that is wrong. Returns every decision it reache
 tool('keep', 'Say a decision still holds after a recall, and why.',
   { target: id, why: z.string() }, (args) => notice.keep({ by, ...args }));
 
-tool('why', 'Everything a decision rests on, down to the first facts and their sources.',
+tool('why', 'Why a decision was made: everything it rests on, down to the first sources, and its story in plain words.',
   { id }, (args) => notice.why(args));
 
 await server.connect(new StdioServerTransport());

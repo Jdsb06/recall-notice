@@ -180,6 +180,8 @@ function drawDetail() {
     : `Decided by ${item.by}. ${item.why ?? ''}`;
   parts.push(el('p', { textContent: origin }));
   if (item.done) parts.push(el('p', { textContent: `Already done: ${item.done}.` }));
+  const saved = recorded.some((e) => e.id === item.id); // the report knows nothing of what a visitor tries here
+  if (item.kind === 'decision' && saved) parts.push(el('p', {}, el('a', { href: `report.html#${item.id}`, textContent: 'Explain this decision step by step' })));
 
   if (item.recalled) {
     parts.push(el('p', {}, el('span', { className: 'word recalled', textContent: `Recalled by ${item.recalled.by}. ` }), item.recalled.reason));

@@ -1,9 +1,9 @@
 # ContextCon submission: Recall Notice
 
-Closes 17 Jan 2027, 11:59 PM PT, which is **18 Jan, 13:29 IST**.
+Submit by **17 Jan 2027, 23:00 IST**. HackerEarth's event page gives that time. Its landing page gives a later one (11:59 PM PT, 18 Jan 13:29 IST), so treat the earlier as the deadline.
 Page: https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/
 
-Confirmed on HackerEarth's own page: 18 or over, solo or up to four, free, must use Meko as the context layer, build period from 7 Nov 2026, a video under 5 minutes, and a public repository with setup instructions. Registration asks for name, email, company, LinkedIn and GitHub.
+Confirmed on HackerEarth's own page: 18 or over, solo or up to four, free, must use Meko as the context layer, build period from 7 Nov 2026, a video under 5 minutes, and a public repository with setup instructions. Registration asks for name, email, company, LinkedIn and GitHub. The submission asks for the theme, a video link, a presentation, a working demo link and the repository. No rule on AI-written code was found. The FAQ says "working professionals and early-career developers", but the landing page welcomes students.
 
 ## The form
 
@@ -23,19 +23,21 @@ Meko is the only thing the agents share. Facts and decisions are Meko memories, 
 **Built with:** Meko, Model Context Protocol, Node.js, Claude Code
 
 **Code:** https://github.com/Jdsb06/recall-notice
-**Recorded run to click through:** https://jdsb06.github.io/recall-notice/
-**Video:** `docs/demo-draft.mp4`, 92 s, captioned, no sound
+**Working demo:** https://jdsb06.github.io/recall-notice/ (a recorded run to click through; the live version runs on your computer with Meko)
+**Audit report:** https://jdsb06.github.io/recall-notice/report.html
+**Presentation:** `docs/presentation.pdf`
+**Video:** `docs/video.mp4`, 1 min 53 s, captioned, no sound. It needs a link, such as an unlisted YouTube upload.
 
 ## How it meets the theme
 
 | The theme asks for | Where to see it |
 |---|---|
-| Trace end to end | `why` follows a decision down to its first sources |
-| Make it readable | The board: one lane per agent, one ticket per fact or decision |
-| Span several agents | Four agents in separate processes share one ledger in Meko |
-| Replay and resume | The board steps through every event; a new session calls `work` and gets what is still open |
+| A multi-agent system that makes real decisions | Four agents run a kitchen: menu, labels, dispatch and buying |
+| Traces for 10 or more decisions | The recorded run has 11 |
+| "Explain this decision" for a non-technical reader | Pick a decision on the board, then "Explain this decision step by step" |
+| An audit report generated from trace data | `report.html` |
+| Encouraged: replay or resume a failed workflow | The board steps through every event; a new session calls `work` and gets what is still open |
 
 ## Before submitting
 
-- Read "Read the full brief" on the theme card. It holds extra deliverables that we have not seen.
 - Try it with real agents: two Claude Code sessions with different `AGENT_NAME`s (README, "Connect your own agents"). The demo agents are scripted. Update "Limits" in the README afterwards.

@@ -5,6 +5,7 @@
 //   ordered and can be read back whole, which search can't promise.
 
 import { read, workList, trail, grounds, preview, sawSince } from '../public/ledger.js';
+import { story } from '../public/story.js';
 
 const KEEPER = 'recall_notice';
 const PAGE = 100;
@@ -155,11 +156,12 @@ export class Notice {
   }
 
   async why({ id }) {
-    const state = read(await this.events());
+    const events = await this.events();
+    const state = read(events);
     const item = state.items.get(id);
     if (!item) throw new Refused(`Nothing has the id ${id}.`);
     return {
-      ...brief(item), why: item.why ?? null, saw: item.saw,
+      ...brief(item), story: story(events, state, id).map((step) => step.text), why: item.why ?? null, saw: item.saw,
       restsOn: grounds(state, id).map((i) => ({ ...brief(i), source: i.source })),
     };
   }

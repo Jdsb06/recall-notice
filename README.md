@@ -8,7 +8,7 @@ Correcting the shared memory fixes the next answer. The 60 labels are still on t
 
 ![The board just after the recall](docs/board.png)
 
-**[Step through the recorded run](https://jdsb06.github.io/recall-notice/)** in your browser.
+**[Step through the recorded run](https://jdsb06.github.io/recall-notice/)** in your browser, or read its **[audit report](https://jdsb06.github.io/recall-notice/report.html)**: 11 decisions, each explained step by step from its trace.
 
 Built for ContextCon, themes "Best auditability" and shared memory. Context layer: [Meko](https://github.com/yugabyte/meko).
 
@@ -24,7 +24,7 @@ Each agent connects to the Recall Notice MCP server and gets seven tools:
 | `decide` | Record a decision, why, and the ids it rests on |
 | `recall` | Take back a wrong fact and see what it reaches |
 | `keep` | Say a decision still holds after a recall, and why |
-| `why` | Everything a decision rests on, down to the first sources |
+| `why` | Everything a decision rests on, down to the first sources, and its story in plain words |
 
 After a recall, a decision is in one of three states:
 
@@ -42,7 +42,13 @@ Recall Notice has no database. Agents run as separate processes and share only M
 - **A conversation as the ledger:** each event is a turn with its reasoning and links. Turns are ordered and can be read back whole, which search can't promise (`conversation_add_message`, `conversation_get`).
 - **`memory_update` on recall:** the memory itself then says it was recalled, so an agent connected straight to Meko is warned too.
 
-`public/ledger.js` works out the states from the events. It has no I/O, and the web page runs the same file.
+### The board, the audit report and picking work up again
+
+- **Board:** `/` steps through every event of a run. Pick a fact to see what would fall with it.
+- **Audit report:** `/report.html` lists each recall, what it reached, what had already been carried out and how it was settled. Under it, every decision is told from its first source to its outcome, for someone who has never seen the system. It is plain code over the trace; no model writes it.
+- **Resume:** an agent that stopped halfway through a recall calls `work` in a new session and gets what is still open, in order. Nothing is kept in the agent.
+
+`public/ledger.js` works out the states from the events and `public/story.js` tells the stories. Neither has any I/O, and the web pages run the same files as the server.
 
 ## Run it
 
