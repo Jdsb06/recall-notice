@@ -8,6 +8,8 @@ Correcting the shared memory fixes the next answer. The 60 labels are still on t
 
 ![The board just after the recall](docs/board.png)
 
+**[Step through the recorded run](https://jdsb06.github.io/recall-notice/)** in your browser.
+
 Built for ContextCon, themes "Best auditability" and shared memory. Context layer: [Meko](https://github.com/yugabyte/meko).
 
 ## How it works
@@ -53,7 +55,7 @@ npm run demo                      # plays the kitchen story, prints MEKO_DATAPAC
 MEKO_DATAPACK=… npm run web       # http://127.0.0.1:4310
 ```
 
-To look at the recorded run without Meko, serve the `public` folder with any static server.
+To host the recorded run yourself, serve the `public` folder with any static server.
 
 **Meko Cloud:** set `MEKO_URL` to its MCP address and `MEKO_TOKEN` to an API key. Not tested yet.
 

@@ -3,21 +3,15 @@
 Closes 17 Jan 2027, 11:59 PM PT, which is **18 Jan, 13:29 IST**.
 Page: https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/
 
-## Steps only you can do
+Confirmed on HackerEarth's own page: 18 or over, solo or up to four, free, must use Meko as the context layer, build period from 7 Nov 2026, a video under 5 minutes, and a public repository with setup instructions. Registration asks for name, email, company, LinkedIn and GitHub.
 
-1. Register on HackerEarth. A listing site says the form asks for name, email, company, LinkedIn and GitHub.
-2. Open the "Read the full brief" link for "Best auditability" and check the extra deliverables. The page text we could read did not include them.
-3. Install Meko on your laptop (Linux x64 or arm64) and run the README steps once.
-4. Try it with real agents: add the MCP server to two Claude Code sessions with different `AGENT_NAME`s, give one the wrong fact, then recall it. This is untested and judges will ask about it. Update "Limits" in the README afterwards.
-5. Make the GitHub repository public (required).
-6. Record the video, under 5 minutes. `docs/demo-draft.mp4` is a 92-second captioned draft to follow; add the real agents from step 4.
-7. Submit.
-
-## Text for the form
+## The form
 
 **Name:** Recall Notice
 
 **One line:** When a fact your agents share turns out wrong, find every decision that rests on it.
+
+**Theme:** Best auditability, "Show Your Work"
 
 **Description:**
 A supplier's sheet says a curry paste has no nuts. One agent plans a menu on it, a second prints 60 "No nuts" labels, a third loads 14 boxes for a school's nut-free table. Then the sheet turns out to be wrong. Correcting shared memory fixes the next answer, but the labels are still on the boxes.
@@ -28,4 +22,20 @@ Meko is the only thing the agents share. Facts and decisions are Meko memories, 
 
 **Built with:** Meko, Model Context Protocol, Node.js, Claude Code
 
-**Theme:** Best auditability
+**Code:** https://github.com/Jdsb06/recall-notice
+**Recorded run to click through:** https://jdsb06.github.io/recall-notice/
+**Video:** `docs/demo-draft.mp4`, 92 s, captioned, no sound
+
+## How it meets the theme
+
+| The theme asks for | Where to see it |
+|---|---|
+| Trace end to end | `why` follows a decision down to its first sources |
+| Make it readable | The board: one lane per agent, one ticket per fact or decision |
+| Span several agents | Four agents in separate processes share one ledger in Meko |
+| Replay and resume | The board steps through every event; a new session calls `work` and gets what is still open |
+
+## Before submitting
+
+- Read "Read the full brief" on the theme card. It holds extra deliverables that we have not seen.
+- Try it with real agents: two Claude Code sessions with different `AGENT_NAME`s (README, "Connect your own agents"). The demo agents are scripted. Update "Limits" in the README afterwards.
