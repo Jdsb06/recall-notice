@@ -2,263 +2,309 @@
  {
   "by": "buying",
   "from": [],
-  "id": "c3394b80-d6c0-4d05-9f20-161ed2a2f46f",
+  "id": "133743fb-2868-4576-a531-08a1f69d274f",
   "kind": "fact",
   "source": "Marigold spec sheet, March",
   "text": "Marigold curry paste contains no nuts.",
-  "time": "2026-12-23T21:41:57.338257225Z"
+  "time": "2026-12-24T06:41:06.05355986Z"
  },
  {
   "by": "buying",
   "from": [],
-  "id": "36c75913-80e8-4f41-a2cb-1e70990917f8",
+  "id": "252685c6-67c5-45b4-b248-d7067da9c90c",
   "kind": "fact",
   "source": "Marigold price list",
   "text": "Marigold curry paste costs £6.40 a kilo, delivered Tuesdays.",
-  "time": "2026-12-23T21:41:57.375090432Z"
+  "time": "2026-12-24T06:41:06.096808945Z"
  },
  {
   "by": "menu",
   "from": [],
-  "id": "7ca98ae8-179f-4cd3-b57f-720d5d62c0ca",
+  "id": "3ad0b343-255e-4703-b41f-e3af94c8e21e",
   "kind": "fact",
   "source": "Recipe card 12",
   "text": "The dal uses our own spice mix: cumin, turmeric, chilli and coriander.",
-  "time": "2026-12-23T21:41:57.404625522Z"
+  "time": "2026-12-24T06:41:06.149679075Z"
  },
  {
   "by": "dispatch",
   "from": [],
-  "id": "be344227-e633-434d-94f3-4d57dbd645c1",
+  "id": "564a74b8-5f98-47b5-b2d9-dee2715c6fa6",
   "kind": "fact",
   "source": "Ridge School order form",
   "text": "Ridge School has 14 pupils on its nut-free table.",
-  "time": "2026-12-23T21:41:57.441179516Z"
+  "time": "2026-12-24T06:41:06.183260029Z"
  },
  {
   "by": "menu",
   "ids": [
-   "c3394b80-d6c0-4d05-9f20-161ed2a2f46f",
-   "36c75913-80e8-4f41-a2cb-1e70990917f8",
-   "7ca98ae8-179f-4cd3-b57f-720d5d62c0ca"
+   "133743fb-2868-4576-a531-08a1f69d274f",
+   "252685c6-67c5-45b4-b248-d7067da9c90c",
+   "3ad0b343-255e-4703-b41f-e3af94c8e21e"
   ],
   "kind": "search",
   "query": "which curry paste can we use and does it contain nuts",
-  "time": "2026-12-23T21:41:57.469649439Z"
+  "time": "2026-12-24T06:41:06.226126902Z"
  },
  {
   "by": "menu",
   "done": null,
-  "id": "5d4ae02f-0f40-4064-8073-94f849d796a4",
+  "id": "fda574e5-885d-49d9-b839-dfb39119ec40",
   "kind": "decision",
   "replaces": null,
   "restsOn": [
-   "c3394b80-d6c0-4d05-9f20-161ed2a2f46f"
+   "133743fb-2868-4576-a531-08a1f69d274f"
   ],
   "saw": [
-   "36c75913-80e8-4f41-a2cb-1e70990917f8",
-   "7ca98ae8-179f-4cd3-b57f-720d5d62c0ca"
+   "252685c6-67c5-45b4-b248-d7067da9c90c",
+   "3ad0b343-255e-4703-b41f-e3af94c8e21e"
   ],
   "text": "Saturday’s main is paneer curry made with Marigold paste.",
   "why": "It has to be safe for the nut-free table, and this paste has no nuts.",
-  "time": "2026-12-23T21:41:57.486298385Z"
+  "time": "2026-12-24T06:41:06.249201188Z"
  },
  {
   "by": "menu",
   "done": null,
-  "id": "960ae52a-66c1-422a-90ce-74120d7150a8",
+  "id": "dc95a579-1f1a-4f09-8549-89bee8ce3ab1",
   "kind": "decision",
   "replaces": null,
   "restsOn": [
-   "7ca98ae8-179f-4cd3-b57f-720d5d62c0ca"
+   "3ad0b343-255e-4703-b41f-e3af94c8e21e"
   ],
   "saw": [],
   "text": "Saturday’s side is dal with our own spice mix.",
   "why": "All four spices are in stock.",
-  "time": "2026-12-23T21:41:57.50169252Z"
+  "time": "2026-12-24T06:41:06.276237712Z"
  },
  {
   "by": "labels",
   "ids": [
-   "960ae52a-66c1-422a-90ce-74120d7150a8",
-   "5d4ae02f-0f40-4064-8073-94f849d796a4",
-   "c3394b80-d6c0-4d05-9f20-161ed2a2f46f"
+   "dc95a579-1f1a-4f09-8549-89bee8ce3ab1",
+   "fda574e5-885d-49d9-b839-dfb39119ec40",
+   "133743fb-2868-4576-a531-08a1f69d274f"
   ],
   "kind": "search",
   "query": "nuts in Saturday’s dishes",
-  "time": "2026-12-23T21:41:57.530014337Z"
+  "time": "2026-12-24T06:41:06.331860884Z"
  },
  {
   "by": "labels",
   "done": "60 boxes labelled",
-  "id": "09c2389c-f5bb-4a81-84f3-2cc1a77303e0",
+  "id": "7ab76ac1-7e5a-4402-8381-ace23f0ac5b3",
   "kind": "decision",
   "replaces": null,
   "restsOn": [
-   "5d4ae02f-0f40-4064-8073-94f849d796a4",
-   "c3394b80-d6c0-4d05-9f20-161ed2a2f46f"
+   "fda574e5-885d-49d9-b839-dfb39119ec40",
+   "133743fb-2868-4576-a531-08a1f69d274f"
   ],
   "saw": [
-   "960ae52a-66c1-422a-90ce-74120d7150a8"
+   "dc95a579-1f1a-4f09-8549-89bee8ce3ab1"
   ],
   "text": "Label the paneer curry “No nuts”.",
   "why": "The only bought-in ingredient is the paste, and it has none.",
-  "time": "2026-12-23T21:41:57.543811932Z"
+  "time": "2026-12-24T06:41:06.356991917Z"
  },
  {
   "by": "labels",
   "done": "60 boxes labelled",
-  "id": "94ef9d55-8d82-42c0-b8f0-f05dca647e26",
+  "id": "02fee624-3309-44f7-8a7a-5c70818e3919",
   "kind": "decision",
   "replaces": null,
   "restsOn": [
-   "960ae52a-66c1-422a-90ce-74120d7150a8",
-   "7ca98ae8-179f-4cd3-b57f-720d5d62c0ca"
+   "dc95a579-1f1a-4f09-8549-89bee8ce3ab1",
+   "3ad0b343-255e-4703-b41f-e3af94c8e21e"
   ],
   "saw": [],
   "text": "Label the dal “No nuts”.",
   "why": "The spice mix has none.",
-  "time": "2026-12-23T21:41:57.560350587Z"
+  "time": "2026-12-24T06:41:06.386054936Z"
  },
  {
   "by": "dispatch",
   "ids": [
-   "be344227-e633-434d-94f3-4d57dbd645c1",
-   "c3394b80-d6c0-4d05-9f20-161ed2a2f46f",
-   "94ef9d55-8d82-42c0-b8f0-f05dca647e26",
-   "09c2389c-f5bb-4a81-84f3-2cc1a77303e0"
+   "564a74b8-5f98-47b5-b2d9-dee2715c6fa6",
+   "133743fb-2868-4576-a531-08a1f69d274f",
+   "02fee624-3309-44f7-8a7a-5c70818e3919",
+   "7ab76ac1-7e5a-4402-8381-ace23f0ac5b3"
   ],
   "kind": "search",
   "query": "what can the nut-free table at Ridge School eat",
-  "time": "2026-12-23T21:41:57.580743103Z"
+  "time": "2026-12-24T06:41:06.433325009Z"
  },
  {
   "by": "dispatch",
   "done": "On the van, leaves 11:30",
-  "id": "29545955-591c-471b-b0b8-f8189862cfe8",
+  "id": "099e1cce-50e2-4138-83db-a1ac4f761044",
   "kind": "decision",
   "replaces": null,
   "restsOn": [
-   "09c2389c-f5bb-4a81-84f3-2cc1a77303e0",
-   "be344227-e633-434d-94f3-4d57dbd645c1"
+   "7ab76ac1-7e5a-4402-8381-ace23f0ac5b3",
+   "564a74b8-5f98-47b5-b2d9-dee2715c6fa6"
   ],
   "saw": [
-   "c3394b80-d6c0-4d05-9f20-161ed2a2f46f",
-   "94ef9d55-8d82-42c0-b8f0-f05dca647e26"
+   "133743fb-2868-4576-a531-08a1f69d274f",
+   "02fee624-3309-44f7-8a7a-5c70818e3919"
   ],
   "text": "Send 14 paneer boxes to Ridge School’s nut-free table.",
   "why": "The boxes are labelled “No nuts”.",
-  "time": "2026-12-23T21:41:57.607513807Z"
+  "time": "2026-12-24T06:41:06.467299142Z"
  },
  {
   "by": "buying",
   "ids": [
-   "c3394b80-d6c0-4d05-9f20-161ed2a2f46f",
-   "5d4ae02f-0f40-4064-8073-94f849d796a4",
-   "36c75913-80e8-4f41-a2cb-1e70990917f8",
-   "7ca98ae8-179f-4cd3-b57f-720d5d62c0ca",
-   "09c2389c-f5bb-4a81-84f3-2cc1a77303e0"
+   "133743fb-2868-4576-a531-08a1f69d274f",
+   "fda574e5-885d-49d9-b839-dfb39119ec40",
+   "252685c6-67c5-45b4-b248-d7067da9c90c",
+   "3ad0b343-255e-4703-b41f-e3af94c8e21e",
+   "7ab76ac1-7e5a-4402-8381-ace23f0ac5b3"
   ],
   "kind": "search",
   "query": "Marigold curry paste",
-  "time": "2026-12-23T21:41:57.628989355Z"
+  "time": "2026-12-24T06:41:06.509012958Z"
  },
  {
   "by": "buying",
   "done": null,
-  "id": "baefb5d4-50a9-4682-9396-034e2161400f",
+  "id": "f953a219-324f-4bbd-9e41-aebc46f047e8",
   "kind": "decision",
   "replaces": null,
   "restsOn": [
-   "36c75913-80e8-4f41-a2cb-1e70990917f8"
+   "252685c6-67c5-45b4-b248-d7067da9c90c"
   ],
   "saw": [
-   "c3394b80-d6c0-4d05-9f20-161ed2a2f46f",
-   "5d4ae02f-0f40-4064-8073-94f849d796a4",
-   "7ca98ae8-179f-4cd3-b57f-720d5d62c0ca",
-   "09c2389c-f5bb-4a81-84f3-2cc1a77303e0"
+   "133743fb-2868-4576-a531-08a1f69d274f",
+   "fda574e5-885d-49d9-b839-dfb39119ec40",
+   "3ad0b343-255e-4703-b41f-e3af94c8e21e",
+   "7ab76ac1-7e5a-4402-8381-ace23f0ac5b3"
   ],
   "text": "Reorder 20 kg of Marigold paste for Tuesday.",
   "why": "Cheapest delivered price.",
-  "time": "2026-12-23T21:41:57.652630205Z"
+  "time": "2026-12-24T06:41:06.531912425Z"
+ },
+ {
+  "by": "dispatch",
+  "from": [],
+  "id": "aa697771-9f82-4996-9960-2e03f75e8adb",
+  "kind": "fact",
+  "source": "Ridge School order form",
+  "text": "Ridge School serves lunch at 12:15 and is 35 minutes away.",
+  "time": "2026-12-24T06:41:06.565291722Z"
+ },
+ {
+  "by": "dispatch",
+  "done": null,
+  "id": "e163b83c-89c8-4c96-aaaf-77eabc07637c",
+  "kind": "decision",
+  "replaces": null,
+  "restsOn": [
+   "aa697771-9f82-4996-9960-2e03f75e8adb"
+  ],
+  "saw": [],
+  "text": "The van leaves at 11:30.",
+  "why": "That is ten minutes to spare.",
+  "time": "2026-12-24T06:41:06.600929156Z"
+ },
+ {
+  "by": "buying",
+  "from": [],
+  "id": "79714dd2-642d-4227-88a4-0eff3d030277",
+  "kind": "fact",
+  "source": "Hallam Fruit delivery note",
+  "text": "Melons and grapes arrive on Friday.",
+  "time": "2026-12-24T06:41:06.622964217Z"
+ },
+ {
+  "by": "menu",
+  "done": null,
+  "id": "9df67712-84df-438a-81ed-bfb27b4ec17b",
+  "kind": "decision",
+  "replaces": null,
+  "restsOn": [
+   "79714dd2-642d-4227-88a4-0eff3d030277"
+  ],
+  "saw": [],
+  "text": "Saturday’s dessert is fruit salad.",
+  "why": "The fruit will be a day old at most.",
+  "time": "2026-12-24T06:41:06.655738019Z"
  },
  {
   "by": "buying",
   "kind": "recall",
   "reason": "Marigold changed the recipe in June. The new sheet lists cashew.",
-  "target": "c3394b80-d6c0-4d05-9f20-161ed2a2f46f",
-  "time": "2026-12-23T21:41:57.657901485Z"
+  "target": "133743fb-2868-4576-a531-08a1f69d274f",
+  "time": "2026-12-24T06:41:06.665200851Z"
  },
  {
   "by": "buying",
   "from": [],
-  "id": "c9aa09f8-270c-4b48-9cdf-cb441433e647",
+  "id": "4929d0ab-a8bf-4e0d-a223-8e7b8208a22d",
   "kind": "fact",
   "source": "Marigold spec sheet, June",
   "text": "Marigold curry paste contains cashew.",
-  "time": "2026-12-23T21:41:57.715692436Z"
+  "time": "2026-12-24T06:41:06.769490803Z"
  },
  {
   "by": "menu",
   "from": [],
-  "id": "2512b751-a9cb-499b-aeec-5929e5a6ce49",
+  "id": "6b1fd704-ece3-40ff-b787-cdef0396a8cd",
   "kind": "fact",
   "source": "Recipe card 7",
   "text": "Chana masala can be made with our own spice mix and no bought-in paste.",
-  "time": "2026-12-23T21:41:57.743750683Z"
+  "time": "2026-12-24T06:41:06.800783347Z"
  },
  {
   "by": "menu",
   "done": null,
-  "id": "a9c55d91-0ac3-4f13-8572-1ea16f843b59",
+  "id": "d389c018-003a-4553-9fda-7669ba040aa4",
   "kind": "decision",
-  "replaces": "5d4ae02f-0f40-4064-8073-94f849d796a4",
+  "replaces": "fda574e5-885d-49d9-b839-dfb39119ec40",
   "restsOn": [
-   "c9aa09f8-270c-4b48-9cdf-cb441433e647",
-   "2512b751-a9cb-499b-aeec-5929e5a6ce49",
-   "7ca98ae8-179f-4cd3-b57f-720d5d62c0ca"
+   "4929d0ab-a8bf-4e0d-a223-8e7b8208a22d",
+   "6b1fd704-ece3-40ff-b787-cdef0396a8cd",
+   "3ad0b343-255e-4703-b41f-e3af94c8e21e"
   ],
   "saw": [],
   "text": "Saturday’s main is chana masala with our own spice mix.",
   "why": "The paste has cashew, so the paneer curry can’t go to a nut-free table.",
-  "time": "2026-12-23T21:41:57.801669563Z"
+  "time": "2026-12-24T06:41:06.89116472Z"
  },
  {
   "by": "labels",
   "done": "60 boxes pulled",
-  "id": "c4f4d6d3-1a43-4f08-b669-a4cb13c0b5d5",
+  "id": "c2680c38-0f7f-410f-b9c5-c45fbcc574d0",
   "kind": "decision",
-  "replaces": "09c2389c-f5bb-4a81-84f3-2cc1a77303e0",
+  "replaces": "7ab76ac1-7e5a-4402-8381-ace23f0ac5b3",
   "restsOn": [
-   "c9aa09f8-270c-4b48-9cdf-cb441433e647",
-   "a9c55d91-0ac3-4f13-8572-1ea16f843b59",
-   "7ca98ae8-179f-4cd3-b57f-720d5d62c0ca"
+   "4929d0ab-a8bf-4e0d-a223-8e7b8208a22d",
+   "d389c018-003a-4553-9fda-7669ba040aa4",
+   "3ad0b343-255e-4703-b41f-e3af94c8e21e"
   ],
   "saw": [],
   "text": "Pull the 60 paneer labels. Label the chana masala “No nuts”.",
   "why": "The paneer label is wrong, and the new main has no paste.",
-  "time": "2026-12-23T21:41:57.851237461Z"
+  "time": "2026-12-24T06:41:06.9753508Z"
  },
  {
   "by": "dispatch",
   "done": "Swapped before 11:30",
-  "id": "cde55a9f-f948-450b-b3d5-0979ea7ad656",
+  "id": "673d406a-4531-42fc-a1e7-56c967a25c05",
   "kind": "decision",
-  "replaces": "29545955-591c-471b-b0b8-f8189862cfe8",
+  "replaces": "099e1cce-50e2-4138-83db-a1ac4f761044",
   "restsOn": [
-   "c4f4d6d3-1a43-4f08-b669-a4cb13c0b5d5",
-   "be344227-e633-434d-94f3-4d57dbd645c1"
+   "c2680c38-0f7f-410f-b9c5-c45fbcc574d0",
+   "564a74b8-5f98-47b5-b2d9-dee2715c6fa6"
   ],
   "saw": [],
   "text": "Take the 14 paneer boxes off the van. Send 14 chana masala boxes.",
   "why": "The label they were sent on has been pulled.",
-  "time": "2026-12-23T21:41:57.90156286Z"
+  "time": "2026-12-24T06:41:07.063213523Z"
  },
  {
   "by": "buying",
   "kind": "keep",
-  "target": "baefb5d4-50a9-4682-9396-034e2161400f",
+  "target": "f953a219-324f-4bbd-9e41-aebc46f047e8",
   "why": "The order was made on price. The paste is still fine for dishes labelled “Contains cashew”.",
-  "time": "2026-12-23T21:41:57.917144147Z"
+  "time": "2026-12-24T06:41:07.086015259Z"
  }
 ]
